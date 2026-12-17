@@ -1,0 +1,1065 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日大赛聚集地_每日创作赛道资讯_社区作品合集</title>
+<meta name="description" content="51每日大赛聚集地是每日创作赛事的信息与作品合集社区，汇总赛道日程、参赛指南、优秀作品点评与创作者故事，帮助新人在创作竞赛中找到方向。">
+<meta name="keywords" content="51每日大赛聚集地,每日大赛,创作赛事资讯,社区作品合集">
+<meta name="author" content="51每日大赛聚集地">
+<meta property="og:title" content="51每日大赛聚集地_每日创作赛道资讯_社区作品合集">
+<meta property="og:description" content="汇总每日创作赛事的赛道日程、参赛指南、作品点评与创作者访谈，一站式了解每日大赛的节奏与玩法。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51meiridasai.example/">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-deep:#1e3a8a;
+  --brand-soft:#e8eefc;
+  --accent:#f0713a;
+  --ink:#1a2130;
+  --ink-2:#4b5566;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,52,110,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+
+/* 顶部条 */
+.topbar{background:var(--brand-deep);color:#dbe6ff;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem;padding-top:.5rem;padding-bottom:.5rem}
+.topbar span{opacity:.95}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#6d8cf5);
+  color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:800;line-height:1.05;text-align:center;
+}
+nav.menu ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.menu a{
+  display:block;padding:.42rem .72rem;border-radius:8px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+nav.menu a:hover,nav.menu a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  width:2.6rem;height:2.4rem;cursor:pointer;color:var(--ink);
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);margin:.22rem auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 12% -10%,#dbe4ff 0%,transparent 60%),
+             linear-gradient(160deg,#eef3ff 0%,#f7f9ff 55%,#fdf4ee 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.55rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:38rem;margin:0 0 1.4rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,91,211,.28)}
+.btn-primary:hover{background:#2549b0;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-deep);line-height:1.2}
+.stat small{color:var(--ink-2);font-size:.8rem}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(31,52,110,.14);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+/* 通用 section */
+section{padding:3rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin:.2rem 0 .55rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,52,110,.13);border-color:#c8d5f5}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .tagline{font-size:.78rem;font-weight:800;color:var(--brand);margin-bottom:.4rem;display:block}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  width:13rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.empty-tip{display:none;color:var(--ink-2);font-size:.9rem;padding:.6rem 0}
+
+/* 作品卡 */
+.work-media{position:relative;border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#eef2fb}
+.work-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.work:hover .work-media img{transform:scale(1.05)}
+.work-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(24,32,48,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.work-actions{display:flex;gap:.55rem;align-items:center;margin-top:.85rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#ffeef0;border-color:#f0a6b2;color:#c0263f}
+.act.saved{background:#eafaf1;border-color:#9fd8ba;color:#177345}
+.author-line{color:var(--ink-2);font-size:.82rem}
+
+/* 日程时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.1rem}
+.timeline li{position:relative;padding:0 0 1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.45rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.time{font-size:.8rem;font-weight:800;color:var(--accent);display:block}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 双栏 */
+.two-col{display:grid;grid-template-columns:1.35fr .9fr;gap:1.8rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.checklist{list-style:none;padding:0;margin:.6rem 0 0}
+.checklist li{display:flex;gap:.55rem;align-items:flex-start;color:var(--ink-2);font-size:.93rem;padding:.3rem 0}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-size:.97rem;font-weight:700;
+  padding:.9rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .ico{transition:transform .22s;color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line)}
+.faq-item.open .faq-a{display:block;padding-top:.85rem}
+
+/* 精选大图 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.feature img{height:100%;min-height:16rem;object-fit:cover}
+.feature-body{padding:1.5rem 1.6rem}
+.feature-body h3{margin:.2rem 0 .6rem;font-size:1.25rem}
+.feature-body p{color:var(--ink-2);font-size:.95rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,25,40,.55);display:none;z-index:130;
+  align-items:center;justify-content:center;padding:1.1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal-close{
+  border:0;background:var(--brand-soft);color:var(--brand-deep);border-radius:8px;
+  padding:.45rem .9rem;font-weight:700;cursor:pointer;font-size:.88rem;
+}
+.modal-foot{margin-top:1.1rem;display:flex;justify-content:flex-end;gap:.5rem}
+.form-row{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.8rem}
+.form-row label{font-size:.85rem;font-weight:700;color:var(--ink)}
+.form-row input,.form-row textarea,.form-row select{
+  border:1px solid var(--line);border-radius:9px;padding:.55rem .7rem;font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.form-row textarea{min-height:5rem;resize:vertical}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{border-color:var(--brand)}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 页脚 */
+footer.site{background:#16213a;color:#b8c4de;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+footer.site a{color:#b8c4de;font-size:.9rem;display:block;padding:.18rem 0}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;color:#93a1bf}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b99b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature img{min-height:13rem;aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.15rem 1rem;box-shadow:0 12px 24px rgba(31,52,110,.1);
+  }
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:.15rem}
+  nav.menu a{padding:.6rem .7rem}
+  .g3,.g4{grid-template-columns:1fr}
+  .hero{padding:2rem 0 2.2rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.55rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.2rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51每日大赛聚集地",
+  "alternateName":"51每日大赛聚集地 · 每日创作赛事社区",
+  "url":"https://www.51meiridasai.example/",
+  "description":"51每日大赛聚集地汇总每日创作赛事的赛道日程、参赛指南、作品合集与创作者故事，服务社区创作爱好者。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51每日大赛聚集地",
+    "url":"https://www.51meiridasai.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51meiridasai.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>每日创作赛道 · 社区作品合集 · 创作者成长社区</span>
+    <span>本期赛道更新：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="51每日大赛聚集地 首页">
+      <span class="mark">51<br>大赛</span>
+      <span>51每日大赛聚集地</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navmenu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="navmenu" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于聚集地</a></li>
+        <li><a href="#tracks">赛道速览</a></li>
+        <li><a href="#works">作品合集</a></li>
+        <li><a href="#schedule">赛事日程</a></li>
+        <li><a href="#guide">参赛指南</a></li>
+        <li><a href="#voices">创作者说</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日创作赛道 · 公开征集</span>
+        <h1 id="hero-title">在 <em>51每日大赛聚集地</em> 找到属于你的每日创作赛道</h1>
+        <p class="lead">这里把每天开赛的创作主题、评审口径、截稿节奏和优秀作品整理成一份可查、可比、可复用的资料库。无论你是想练手感的新手，还是长期稳定投稿的老作者，都能在每日大赛的循环里找到清晰的下一步。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览今日作品合集</a>
+          <a class="btn btn-ghost" href="#guide">查看参赛指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>365+</b><small>全年连续开赛日数</small></div>
+          <div class="stat"><b>12</b><small>常设创作赛道</small></div>
+          <div class="stat"><b>48h</b><small>单期评审反馈周期</small></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="51每日大赛聚集地社区创作者围桌讨论每日创作主题与赛道方向" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">51每日大赛聚集地是什么</h2>
+        <p>它不是一场比赛，而是一个为“每天都能写、每天都能交”的创作节奏服务的长期社区入口。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">定位</span>
+          <h3>每日开赛的创作信息站</h3>
+          <p>每日大赛的核心是“短周期 + 高频次”。我们把每天的主题、方向限制、字数与格式要求统一归档，让参赛者在十分钟内看懂当天要做什么、怎么交。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">内容</span>
+          <h3>作品合集与点评并重</h3>
+          <p>每期结束后，编辑会从当日投稿中挑出若干代表作品，配以简短点评与改进建议。比起名次，这些拆解更能帮作者看清差距在哪里。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">氛围</span>
+          <h3>鼓励持续而非爆发</h3>
+          <p>每日大赛聚集地强调“完成度优先”。我们不鼓励为了冲榜反复修改同一篇，而是希望作者在连续参赛中建立手感、素材库和稳定的表达习惯。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">评审</span>
+          <h3>公开的评审口径</h3>
+          <p>每期赛题都会附带评审关注点，例如结构完整性、信息密度、语言节奏等。规则的透明让新手知道努力方向，也让老作者减少误判。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">社区</span>
+          <h3>创作者之间的互评机制</h3>
+          <p>作品合集的评论区开放互评，作者可以互相指出问题、交换素材和方法。很多高频参赛者正是在每天的互评里完成了水平爬坡。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">成长</span>
+          <h3>从一次投稿到长期记录</h3>
+          <p>页面按赛道与日期归档作品，形成个人可回溯的创作轨迹。坚持三个月之后回看，你会惊讶于自己在每日大赛里积累的题材广度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛道 -->
+  <section id="tracks" aria-labelledby="tracks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Tracks</span>
+        <h2 id="tracks-title">每日大赛常设赛道速览</h2>
+        <p>十二个常设方向覆盖短篇、评论、观察、技巧等不同创作形态，参赛者可自由选择当日最顺手的赛道。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <h3>日常随笔赛道</h3>
+          <p>以当天生活切片为题，强调真实观察与细节密度，字数多控制在八百字以内。</p>
+        </article>
+        <article class="card">
+          <h3>微小说赛道</h3>
+          <p>需要一个完整的冲突与转折，鼓励在有限篇幅内完成悬念铺垫与结尾反转。</p>
+        </article>
+        <article class="card">
+          <h3>观点短评赛道</h3>
+          <p>针对当日热点提出明确立场，要求论据扎实、结构清楚，避免情绪化表达。</p>
+        </article>
+        <article class="card">
+          <h3>城市观察赛道</h3>
+          <p>记录街区、店铺、通勤与人群的细微变化，适合把日常行走变成可读的现场笔记。</p>
+        </article>
+        <article class="card">
+          <h3>写作技巧赛道</h3>
+          <p>围绕一个具体技法做演示，例如如何用三句话立住人物，要求有正反例对比。</p>
+        </article>
+        <article class="card">
+          <h3>影像配文赛道</h3>
+          <p>为一组照片或画面补写文字，考验作者在视觉线索与文字节奏之间的平衡能力。</p>
+        </article>
+        <article class="card">
+          <h3>读书摘记赛道</h3>
+          <p>从近期阅读中摘出一段并写延伸思考，重点在于把个人经验接进文本。</p>
+        </article>
+        <article class="card">
+          <h3>人物速写赛道</h3>
+          <p>用短篇幅写出一个具体的人：动作、口头禅、习惯与一个瞬间，胜在真实。</p>
+        </article>
+        <article class="card">
+          <h3>创意脑洞赛道</h3>
+          <p>接受设定类题面，鼓励非常规结构，评审更看重完成度而非天马行空本身。</p>
+        </article>
+        <article class="card">
+          <h3>非遗与手艺赛道</h3>
+          <p>记录传统技艺在当下的样貌，要求可核查的细节与克制的叙述口吻。</p>
+        </article>
+        <article class="card">
+          <h3>旅行地志赛道</h3>
+          <p>写一次短途出行的具体结论，避免罗列景点，强调路线与感受的因果关系。</p>
+        </article>
+        <article class="card">
+          <h3>对话实录赛道</h3>
+          <p>以问答或对谈形式呈现一个话题，考验整理效率与信息取舍能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品合集 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Works</span>
+        <h2 id="works-title">近期作品合集与社区互评</h2>
+        <p>以下为编辑从近几日投稿中挑出的代表作品，可按赛道筛选或直接搜索标题、作者关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip" data-track="all" aria-pressed="true">全部</button>
+        <button class="chip" data-track="随笔" aria-pressed="false">日常随笔</button>
+        <button class="chip" data-track="小说" aria-pressed="false">微小说</button>
+        <button class="chip" data-track="观点" aria-pressed="false">观点短评</button>
+        <button class="chip" data-track="观察" aria-pressed="false">城市观察</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品标题或作者…" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的作品，试试更换赛道或清空搜索关键词。</p>
+
+      <div class="grid g3" id="workGrid">
+
+        <article class="card work" data-track="随笔" data-text="清晨六点半的公交车 林知夏 早班车 通勤 日常随笔赛道">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=800&q=70" alt="清晨公交站台候车人群，日常随笔赛道作品《清晨六点半的公交车》配图" width="800" height="500" loading="lazy">
+            <span class="work-badge">日常随笔</span>
+          </div>
+          <h3>清晨六点半的公交车</h3>
+          <p>作者林知夏把一段固定通勤写成节奏练习：同一班车、同一站台，人物与天气的微小变化让重复的日子有了层次。</p>
+          <div class="work-actions">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">86</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <p class="author-line">投稿日期：2026-12-01 · 评审关注：细节密度</p>
+        </article>
+
+        <article class="card work" data-track="小说" data-text="第七把钥匙 周砚 微小说 悬念 反转 微小说赛道">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色中的旧式门锁与钥匙，微小说赛道作品《第七把钥匙》配图" width="800" height="500" loading="lazy">
+            <span class="work-badge">微小说</span>
+          </div>
+          <h3>第七把钥匙</h3>
+          <p>周砚用六百字完成一个封闭空间的谜面，结尾处的身份翻转干净利落，被编辑列为当日结构范例。</p>
+          <div class="work-actions">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">132</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <p class="author-line">投稿日期：2026-12-01 · 评审关注：悬念铺垫</p>
+        </article>
+
+        <article class="card work" data-track="观点" data-text="慢一点的城市 苏南 观点短评 公共空间 观点短评赛道">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市街道与行人步道，观点短评赛道作品《慢一点的城市》配图" width="800" height="500" loading="lazy">
+            <span class="work-badge">观点短评</span>
+          </div>
+          <h3>慢一点的城市</h3>
+          <p>苏南以一条步行道的改造为例，讨论公共空间的效率与人情味如何取舍，论据清晰，结尾克制冷峻。</p>
+          <div class="work-actions">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">74</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <p class="author-line">投稿日期：2026-11-30 · 评审关注：论据扎实</p>
+        </article>
+
+        <article class="card work" data-track="观察" data-text="菜市场里的排班表 陈予 城市观察 摊位 社区 城市观察赛道">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="清晨菜市场摊位场景，城市观察赛道作品《菜市场里的排班表》配图" width="800" height="500" loading="lazy">
+            <span class="work-badge">城市观察</span>
+          </div>
+          <h3>菜市场里的排班表</h3>
+          <p>陈予记录了摊主们自制的排班纸条，从一张纸看懂一个社区的时间秩序，被评委称为“最有生活质感的观察”。</p>
+          <div class="work-actions">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">98</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <p class="author-line">投稿日期：2026-11-30 · 评审关注：现场细节</p>
+        </article>
+
+        <article class="card work" data-track="随笔" data-text="雨天的读书角 何舟 日常随笔 阅读 社区 日常随笔赛道">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="雨天窗边的书架与阅读角，日常随笔赛道作品《雨天的读书角》配图" width="800" height="500" loading="lazy">
+            <span class="work-badge">日常随笔</span>
+          </div>
+          <h3>雨天的读书角</h3>
+          <p>何舟把社区阅览室的潮湿气味、翻页声与陌生人之间的沉默写得具体，文字安静但信息密度很高。</p>
+          <div class="work-actions">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">61</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <p class="author-line">投稿日期：2026-11-29 · 评审关注：语言节奏</p>
+        </article>
+
+        <article class="card work" data-track="小说" data-text="修钟人的下午 顾清和 微小说 手艺 时间 微小说赛道">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?auto=format&fit=crop&w=800&q=70" alt="老式座钟与修表工具，微小说赛道作品《修钟人的下午》配图" width="800" height="500" loading="lazy">
+            <span class="work-badge">微小说</span>
+          </div>
+          <h3>修钟人的下午</h3>
+          <p>顾清和写一桩看似无害的委托，把时间和信任放在同一只座钟里，结尾留白恰到好处，评论区讨论热烈。</p>
+          <div class="work-actions">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">117</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <p class="author-line">投稿日期：2026-11-29 · 评审关注：留白处理</p>
+        </article>
+
+      </div>
+
+      <div style="margin-top:1.6rem">
+        <button class="btn btn-ghost" id="loadMore" type="button">加载更多作品合集</button>
+        <span class="author-line" id="loadTip" style="margin-left:.6rem"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选作品 -->
+  <section aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="feature work">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=70" alt="创作者在台灯下书写稿件，本期编辑推荐作品《把一天写薄》配图" width="1000" height="700" loading="lazy">
+        <div class="feature-body">
+          <span class="kicker">Editor's Pick</span>
+          <h3 id="feature-title">本期编辑推荐：《把一天写薄》</h3>
+          <p>作者用一上午处理掉三件拖了很久的小事，把“写下来”当作清理内心的方式。全文没有一句自我表扬，却让人看完想立刻翻开笔记本。评委给出的意见是：比喻密度略高，若再删掉两处修饰，节奏会更利落。</p>
+          <p style="margin-top:.8rem">这类作品正是每日大赛聚集地最想保留的样本——它不依赖戏剧性事件，只把普通的一天处理得诚实、有分寸。</p>
+          <div class="work-actions" style="margin-top:1rem">
+            <button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">205</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act share" type="button">分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日程 -->
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <span class="kicker">Schedule</span>
+          <h2 id="schedule-title">每日大赛的赛程与反馈节奏</h2>
+          <p>固定节奏让参赛变得可预期，也方便作者把每日大赛嵌入自己的日程表。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span class="time">每日 08:00</span>
+            <h3>当日赛题发布</h3>
+            <p>发布主题、可选赛道、字数区间与评审关注点。作者可先收藏题目，利用通勤或午休时间构思。</p>
+          </li>
+          <li>
+            <span class="time">每日 08:00 – 22:00</span>
+            <h3>投稿窗口开放</h3>
+            <p>参赛者通过聚集地提交作品，系统自动记录提交时间。为避免临期拥挤，建议提前两小时完成。</p>
+          </li>
+          <li>
+            <span class="time">次日 10:00</span>
+            <h3>初评与互评开启</h3>
+            <p>编辑完成初筛后，作品合集页面开放点赞与评论，作者之间可以就结构、语言、信息密度交换意见。</p>
+          </li>
+          <li>
+            <span class="time">次日 18:00</span>
+            <h3>代表作品公布</h3>
+            <p>当选作品进入作品合集，并附上简短点评。未入选作品仍保留在个人轨迹中，可继续修改后投稿其他赛道。</p>
+          </li>
+          <li>
+            <span class="time">周末</span>
+            <h3>赛道周榜与创作者访谈</h3>
+            <p>每周汇总一次各赛道表现，并邀请一位高频参赛者聊聊自己的选题方法与素材管理习惯。</p>
+          </li>
+        </ol>
+      </div>
+      <aside class="panel">
+        <h3>参赛前先看这五点</h3>
+        <ul class="checklist">
+          <li>读清主题里的限定词，宁可窄一点也不要跑题。</li>
+          <li>优先保证完成度，先写完再考虑润色。</li>
+          <li>字数控制在要求区间内，超出部分常被扣分。</li>
+          <li>标题尽量具体，避免类似“无题”或泛泛表达。</li>
+          <li>提交前通读一遍，删掉重复的形容词与解释句。</li>
+        </ul>
+        <p style="color:var(--ink-2);font-size:.9rem;margin-top:.9rem">这些条目来自近三个月评审反馈中出现频率最高的问题，按顺序自查通常能避开大部分低级失误。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 参赛指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">新手如何参与每日大赛聚集地</h2>
+        <p>第一次参加每日大赛，不需要准备复杂材料，只需要三个动作：读题、开写、按时提交。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">Step 01</span>
+          <h3>先选定一个赛道</h3>
+          <p>赛道决定写法与评委关注点。新手建议从日常随笔或城市观察入手，这类题目门槛低、素材就在身边，容易写出具体内容。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">Step 02</span>
+          <h3>用提纲压住篇幅</h3>
+          <p>在动笔前用三到五个短句列出段落任务，例如“场景—冲突—转折—收束”。提纲能有效避免写到一半发散或虎头蛇尾。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">Step 03</span>
+          <h3>按时提交并留下记录</h3>
+          <p>提交后不要急着关掉页面，可以回看一遍自己的作品合集条目，记录本次的完成度与时间成本，为下周的参赛节奏做准备。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">进阶</span>
+          <h3>建立自己的素材本</h3>
+          <p>把每天在通勤、会议、菜市场里听到的对话记成一行，一周后回看，通常能凑出两三个可用的选题，这比临场想题高效得多。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">进阶</span>
+          <h3>学会读评审意见</h3>
+          <p>点评往往只有一两句，但指向明确。收到“信息密度不足”时，先检查是否写了很多感受却缺少事实；收到“节奏拖沓”时，优先删掉修饰。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">进阶</span>
+          <h3>参与互评而非只等结果</h3>
+          <p>给别人的作品写一条具体建议，比反复刷新榜单更有用。你会发现，指出他人问题时，自己也同步修正了同样的毛病。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者说 -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">常驻创作者怎么看待每日大赛</h2>
+        <p>连续参赛超过一百天的作者，往往已经形成自己的方法。下面几位分享了他们在赛道里的实际经验。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>林知夏 · 连续参赛 168 天</h3>
+          <p>“我最大的收获不是写了多少篇，而是终于摸清自己一天里哪个时段最能写。现在我固定在早班车上构思，午休二十分钟定稿，节奏稳了，质量反而上来了。”</p>
+          <button class="act author-btn" type="button" data-author="林知夏" data-role="日常随笔赛道常驻作者" data-info="连续参赛 168 天，擅长把通勤与社区生活写成有节奏的短篇。代表作《清晨六点半的公交车》，累计获得社区点赞 900 余次，常用方法为“先写场景再补情绪”。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>周砚 · 微小说赛道</h3>
+          <p>“微小说的难点是结尾。我的习惯是先想好最后一句话，再倒推中间六百字要埋哪些线索。每日大赛题面短，反而逼着我把结构想清楚再落笔，这一点比自由创作更锻炼人。”</p>
+          <button class="act author-btn" type="button" data-author="周砚" data-role="微小说赛道常驻作者" data-info="参赛 120 天，专注短篇悬念结构。代表作《第七把钥匙》《修钟人的下午》，多次进入编辑推荐。习惯从结尾倒推提纲，强调线索必须可回收。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>陈予 · 城市观察赛道</h3>
+          <p>“我以前写东西总爱讲道理，现在每天都被迫交一个具体场景。写菜市场排班表那篇时，我在摊位前站了四十分钟，光看纸条，比看十篇方法论都有用。”</p>
+          <button class="act author-btn" type="button" data-author="陈予" data-role="城市观察赛道常驻作者" data-info="参赛 95 天，擅长现场细节采集。代表作《菜市场里的排班表》，主张先观察再下结论，反对在没有事实支撑时输出观点。">查看作者信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:56rem">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 51每日大赛聚集地的常见问题</h2>
+        <p>点击问题查看解答，仍有疑问可在页面底部提交你的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">需要会员或付费才能参加每日大赛吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>不需要。每日大赛的赛题发布、投稿通道、作品合集与互评均免费开放。聚集地只提供信息归档与社区互动，不设付费门槛，也不要求购买任何课程或工具。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以同时投稿多个赛道吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可以，但同一篇稿件建议只投一个赛道。若一篇文字同时符合随笔与观察的特征，请选择更贴近题面要求的那个方向，并在文中体现该赛道的关注点，避免评审时出现定位模糊。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">未入选的作品会保留吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>会。所有按时提交的作品都会归入个人创作轨迹，可在作品合集页面通过作者名检索。未入选不代表质量不足，常常只是与当日题面契合度不够，作者可以修改后参加后续开放的赛道。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">评审只看得分，不看过程吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>评审更看重完成度与题面契合度，而不是修辞的华丽程度。每日大赛聚集地的代表作品里，相当一部分是朴素但结构完整的短篇，这说明稳定完成、说清一件事，比堆砌表达更被认可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提高作品进入合集的机会？<span class="ico">+</span></button>
+        <div class="faq-a"><p>三个实用建议：第一，标题具体到场景或人物；第二，开头两段内出现明确的事实或动作；第三，结尾不要重复前文结论。做到这三点，作品在初筛阶段的通过率会明显提升。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">社区互评出现争议怎么办？<span class="ico">+</span></button>
+        <div class="faq-a"><p>互评应聚焦作品本身，讨论结构与表达，不对作者做人身评价。若遇到与作品无关的争执，可使用页面底部的反馈入口提交说明，编辑会在一个工作日内核对并处理。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 反馈 -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="panel" style="display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;align-items:center;background:linear-gradient(135deg,#eef3ff,#fdf4ee)">
+        <div>
+          <h3 id="cta-title" style="font-size:1.25rem">把明天的题目，写进今晚的计划里</h3>
+          <p style="color:var(--ink-2);margin:.5rem 0 0">每天都有新的赛题在等待被写成文字。你可以在聚集地查看今日赛道、浏览昨日作品、提交自己的问题与建议，也可以把喜欢的作品收藏起来慢慢回看。真正决定水平的，从来不是某一次的高分，而是连续几十天都愿意坐下来的那份稳定。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.6rem">
+          <button class="btn btn-primary" id="openSubmit" type="button">提交我的问题或投稿建议</button>
+          <a class="btn btn-ghost" href="#tracks" style="text-align:center">再去看赛道速览</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>51每日大赛聚集地</h4>
+        <p>一个围绕每日创作赛事建立的信息与作品社区，负责归档赛题、整理作品合集、开放互评与反馈通道。内容每日更新，节奏公开透明。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于聚集地</a>
+        <a href="#tracks">赛道速览</a>
+        <a href="#works">作品合集</a>
+        <a href="#schedule">赛事日程</a>
+      </div>
+      <div>
+        <h4>参与入口</h4>
+        <a href="#guide">参赛指南</a>
+        <a href="#voices">创作者说</a>
+        <a href="#faq">常见问题</a>
+        <a href="#cta-title">反馈与建议</a>
+      </div>
+      <div>
+        <h4>更新信息</h4>
+        <p>最近更新：2026 年 12 月 3 日</p>
+        <p>常设赛道 12 个，单期评审反馈约 48 小时，社区互评每日开放。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51每日大赛聚集地 · 每日创作赛事资讯与作品社区</span>
+      <span>本站内容为社区整理与作者投稿，图片来源第三方图库</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <div class="modal-foot">
+      <button class="modal-close" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('navmenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.like-num');
+      var cur = parseInt(num.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      num.textContent = liked ? (cur + 1) : (cur - 1);
+      showToast(liked ? '已为这篇作品点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，可在作品合集回看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var card = copyBtn.closest('.work');
+      var title = card ? card.querySelector('h3').textContent : '51每日大赛聚集地';
+      var link = location.href.split('#')[0] + '#works';
+      var done = function(){ showToast('已复制《' + title + '》的链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link + ' ' + title).then(done).catch(done);
+      } else {
+        done();
+      }
+      return;
+    }
+    var shareBtn = e.target.closest('.share');
+    if(shareBtn){
+      showToast('分享链接已生成，可转发给社区好友');
+      return;
+    }
+  });
+
+  /* 赛道筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTrack = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var trackOK = (currentTrack === 'all') || (w.dataset.track === currentTrack);
+      var textOK = !q || (w.dataset.text || '').toLowerCase().indexOf(q) > -1;
+      var show = trackOK && textOK;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      currentTrack = c.dataset.track;
+      chips.forEach(function(o){ o.setAttribute('aria-pressed', o === c ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 加载更多作品 */
+  var extraWorks = [
+    {
+      track:'观察', title:'凌晨四点的配送站', author:'吴衡',
+      text:'吴衡记录了配送站在凌晨的交接流程，从手写清单到口头确认，写出了一个行业最真实的效率来源。',
+      alt:'凌晨配送站内工作人员核对订单，城市观察赛道作品《凌晨四点的配送站》配图',
+      img:'https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=70',
+      date:'2026-11-28', focus:'流程细节', likes:53
+    },
+    {
+      track:'随笔', title:'楼道里的那盆绿萝', author:'何以宁',
+      text:'何以宁写一盆被邻居轮流照料的绿萝，用植物状态串起整栋楼的作息，被读者称为“最温柔的观察”。',
+      alt:'居民楼楼道窗台摆放的绿萝盆栽，日常随笔赛道作品《楼道里的那盆绿萝》配图',
+      img:'https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=800&q=70',
+      date:'2026-11-28', focus:'线索串联', likes:69
+    },
+    {
+      track:'观点', title:'我们为什么需要慢写作', author:'钟越',
+      text:'钟越从每日大赛的高频投稿现象出发，讨论速度与质量的边界，提出“先求完成再求完整”的务实主张。',
+      alt:'写字桌上的笔记本与钢笔，观点短评赛道作品《我们为什么需要慢写作》配图',
+      img:'https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70',
+      date:'2026-11-27', focus:'立场清晰', likes:88
+    }
+  ];
+  var loaded = false;
+  var loadMore = document.getElementById('loadMore');
+  var loadTip = document.getElementById('loadTip');
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  loadMore.addEventListener('click', function(){
+    if(loaded) return;
+    var grid = document.getElementById('workGrid');
+    extraWorks.forEach(function(w){
+      var art = document.createElement('article');
+      art.className = 'card work';
+      art.dataset.track = w.track;
+      art.dataset.text = w.title + ' ' + w.author + ' ' + w.track + ' ' + w.text;
+      art.innerHTML =
+        '<div class="work-media">' +
+          '<img src="' + w.img + '" alt="' + esc(w.alt) + '" width="800" height="500" loading="lazy">' +
+          '<span class="work-badge">' + esc(w.track === '随笔' ? '日常随笔' : w.track === '观点' ? '观点短评' : '城市观察') + '</span>' +
+        '</div>' +
+        '<h3>' + esc(w.title) + '</h3>' +
+        '<p>' + esc(w.text) + '</p>' +
+        '<div class="work-actions">' +
+          '<button class="act like" type="button" aria-pressed="false">❤ 点赞 <span class="like-num">' + w.likes + '</span></button>' +
+          '<button class="act save" type="button" aria-pressed="false">☆ 收藏</button>' +
+          '<button class="act copy" type="button">复制链接</button>' +
+        '</div>' +
+        '<p class="author-line">投稿日期：' + w.date + ' · 评审关注：' + w.focus + '</p>';
+      grid.appendChild(art);
+    });
+    works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+    applyFilter();
+    loaded = true;
+    loadMore.style.display = 'none';
+    loadTip.textContent = '已加载全部作品合集条目';
+    showToast('已加载更多作品合集');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 作者信息弹窗 */
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.dataset.author + ' · 作者信息',
+        '<p><strong>赛道身份：</strong>' + esc(btn.dataset.role) + '</p>' +
+        '<p style="margin-top:.5rem">' + esc(btn.dataset.info) + '</p>' +
+        '<p style="margin-top:.5rem;color:#7b869a;font-size:.85rem">以上信息由作者在聚集地投稿时所填，仅用于社区交流展示。</p>');
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('提交问题或投稿建议',
+      '<p>请填写你的问题或建议，编辑会整理后放入后续的常见问题与反馈汇总中。</p>' +
+      '<form id="submitForm" style="margin-top:.9rem">' +
+        '<div class="form-row"><label for="sfName">称呼</label><input id="sfName" type="text" placeholder="例如：小周" required></div>' +
+        '<div class="form-row"><label for="sfType">类型</label>' +
+          '<select id="sfType"><option>参赛流程问题</option><option>赛道设置建议</option><option>作品合集反馈</option><option>社区互评建议</option></select>' +
+        '</div>' +
+        '<div class="form-row"><label for="sfText">内容</label><textarea id="sfText" placeholder="请尽量写清具体场景，方便我们回复" required></textarea></div>' +
+        '<button class="btn btn-primary" type="submit">提交</button>' +
+      '</form>');
+    var form = document.getElementById('submitForm');
+    form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var name = document.getElementById('sfName').value.trim();
+      var type = document.getElementById('sfType').value;
+      closeModal();
+      showToast('已收到' + (name ? '「' + name + '」' : '') + '的' + type + '，感谢反馈');
+    });
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
