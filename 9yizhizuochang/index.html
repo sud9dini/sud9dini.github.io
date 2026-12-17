@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9一制作厂官网_一站式定制制作服务_9一制作厂品牌直营</title>
+<meta name="description" content="9一制作厂官网，专注一站式定制制作服务，设计打样、柔性生产、品控交付全流程自营，服务企业与个人客户，欢迎在线咨询打样。">
+<meta name="keywords" content="9一制作厂,9一制作厂官网,定制制作,一站式制作,柔性生产,设计打样">
+<link rel="canonical" href="https://www.9yizy.com/">
+<style>
+:root{
+  --ink:#16232e;
+  --ink-2:#3c4c5a;
+  --ink-3:#6a7b88;
+  --brand:#d9480f;
+  --brand-2:#f06a2c;
+  --brand-dark:#a83505;
+  --teal:#0f6e6b;
+  --bg:#f7f9fa;
+  --card:#ffffff;
+  --line:#e2e9ee;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,35,46,.08);
+  --shadow-lg:0 16px 44px rgba(22,35,46,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:#ffd9c4;color:var(--ink)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink)}
+.logo .mark{
+  width:2.3rem;height:2.3rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1rem;font-weight:900;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);letter-spacing:.16em}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:#fff0e8;color:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.15rem;line-height:1;color:var(--ink);cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.6rem 1.25rem 1rem}
+  .site-nav a{padding:.8rem .6rem;border-bottom:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#16232e 0%,#1d3442 45%,#0f6e6b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,106,44,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 3.6rem}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffb27a}
+.hero p.lead{color:#d9e6ee;font-size:1.02rem;margin:0 0 1.6rem;max-width:34em}
+.badge{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;font-size:.78rem;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);letter-spacing:.08em;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(217,72,15,.34)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 14px 30px rgba(217,72,15,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:32rem}
+.stats div{border-left:2px solid rgba(255,255,255,.28);padding-left:.8rem}
+.stats strong{display:block;font-size:1.5rem;color:#ffb27a;line-height:1.2}
+.stats span{font-size:.8rem;color:#c8d9e3}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.18);
+  transform:rotate(-1.2deg);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem;gap:1.8rem}
+  .hero-visual{transform:none;order:-1}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr;gap:.6rem}
+  .stats div{display:flex;align-items:baseline;gap:.6rem;border-left:2px solid rgba(255,255,255,.28)}
+  .stats strong{font-size:1.25rem}
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.16em}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.35rem 0 .7rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#ffcdb0}
+.card h3{margin:.5rem 0 .55rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#fff1e9;color:var(--brand-dark);font-weight:800;
+}
+.card.media{padding:0;overflow:hidden}
+.card.media img{aspect-ratio:16/10;object-fit:cover}
+.card.media .body{padding:1.2rem 1.35rem 1.5rem}
+.card.media h3{margin-top:.75rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(217,72,15,.28)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-size:.9rem;min-width:11rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.hidden{display:none !important}
+
+/* cases */
+.case-actions{display:flex;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.mini.on[data-like],.mini.on[data-fav]{background:#fff1e9;border-color:var(--brand-2);color:var(--brand-dark)}
+.mini[data-like]{background:#eef6f6;border-color:#bfdedd;color:var(--teal)}
+.mini[data-like].on{background:var(--teal);border-color:var(--teal);color:#fff}
+
+/* process */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:900;color:#ffcdb0;line-height:1;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .4rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+@media (max-width:960px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-btn:hover{background:#fbfdff}
+.faq-btn .plus{color:var(--brand);font-size:1.25rem;transition:transform .2s ease}
+.faq-btn[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-panel p{margin:0;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.94rem}
+
+/* reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.review .who{display:flex;align-items:center;gap:.75rem;margin-top:1rem}
+.avatar{
+  width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--teal),#149c96);flex:none;font-size:.95rem;
+}
+.who b{display:block;font-size:.92rem}
+.who span{font-size:.79rem;color:var(--ink-3)}
+.quote{font-size:.96rem;color:var(--ink-2);margin:0}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  display:grid;grid-template-columns:7.5rem 1fr;gap:1.2rem;transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#ffcdb0;transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-date{font-weight:800;color:var(--teal);font-size:.9rem;letter-spacing:.04em}
+.news-date small{display:block;font-weight:600;color:var(--ink-3);font-size:.76rem}
+.news-item h3{margin:.1rem 0 .45rem;font-size:1.05rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+@media (max-width:620px){.news-item{grid-template-columns:1fr;gap:.5rem}}
+
+/* about / cta */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.chk{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.5rem}
+.chk li{padding-left:1.5rem;position:relative;color:var(--ink-2);font-size:.94rem}
+.chk li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:900}
+.cta-box{
+  background:linear-gradient(120deg,#0f6e6b,#16232e);color:#fff;border-radius:20px;
+  padding:2.4rem 2rem;display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-box h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.8vw,1.75rem)}
+.cta-box p{margin:0;color:#cfe2e6;font-size:.95rem;max-width:34em}
+.cta-box .btn-primary{white-space:nowrap}
+
+/* footer */
+.site-footer{background:#101b24;color:#b8c7d3;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b8c7d3}
+.site-footer a:hover{color:#ffb27a}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa1b0}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#16232e;color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,27,36,.6);display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.8rem;box-shadow:var(--shadow-lg);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-3);margin:.8rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:5rem;resize:vertical}
+.rate-stars{display:flex;gap:.35rem}
+.rate-stars button{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .65rem;font-size:1rem;
+  color:#c9d4dc;cursor:pointer;transition:all .16s;
+}
+.rate-stars button.on{color:#f0a13a;border-color:#f0a13a;background:#fff7ec}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="9一制作厂官网首页">
+      <span class="mark" aria-hidden="true">9一</span>
+      <span>9一制作厂
+        <small>定制制作 · 品牌直营</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">服务能力</a></li>
+        <li><a href="#product">制作品类</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#case">精选案例</a></li>
+        <li><a href="#news">厂区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系打样</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">9一制作厂 · 一站式定制制作</span>
+        <h1 id="heroTitle">9一制作厂官网：把每一个<em>定制制作</em>需求，做成可交付的成品</h1>
+        <p class="lead">从结构拆解、打样试产到批量出货，9一制作厂以自营车间与稳定供应链承接企业礼赠、门店陈列、活动道具、品牌周边等定制制作任务。设计师与工程师同在一线，接单当天给出工艺建议与工期表。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">在线提交打样需求</a>
+          <a class="btn btn-ghost" href="#case">查看落地案例</a>
+        </div>
+        <div class="stats" aria-label="9一制作厂关键数据">
+          <div><strong>12年</strong><span>一线制作积累</span></div>
+          <div><strong>2600+</strong><span>累计交付项目</span></div>
+          <div><strong>48h</strong><span>常规打样响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=70" alt="9一制作厂车间里工人正在对定制制作件进行装配与尺寸复核" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="svcTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SERVICE 服务能力</div>
+        <h2 id="svcTitle">把定制制作拆成能落地的六件事</h2>
+        <p>许多定制制作项目卡住的环节，并不是创意不够，而是工艺选择、结构强度、交期节奏三者没有提前对齐。9一制作厂把这些工作前置，让客户在确认方案时就能看到完整的制作路径。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">绘</div>
+          <h3>结构深化与图纸</h3>
+          <p>拿到效果图后，团队会完成尺寸拆分、材料替换与承重核算，输出可直接排产的加工图纸，避免后期返工导致工期压缩。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">样</div>
+          <h3>快速打样与试产</h3>
+          <p>常规物料48小时出样，异形件同步给出替代方案。打样阶段即可确认颜色、手感与结构，减少批量制作的判断偏差。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">产</div>
+          <h3>柔性批量生产</h3>
+          <p>小批量从50件起做，大批量按月分批发货。车间按订单分线排产，旺季也能保证定制制作任务有序推进、按期交付。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">检</div>
+          <h3>全流程品控</h3>
+          <p>来料抽检、半成品巡检、成品全检三道关口，每批附带质检记录。尺寸误差、色差与表面瑕疵均在出货前完成记录说明。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">装</div>
+          <h3>包装与物流</h3>
+          <p>异形件单独开模防护，易碎品加厚缓冲层。按客户需求提供分仓、分店配送与到货签收提醒，减少落地环节的损耗。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">服</div>
+          <h3>售后与补单</h3>
+          <p>首单资料长期留存，二次补单无需重新打样。出现运输破损或装配问题，按批次追溯并快速补发，保障使用节奏不中断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="product" class="alt" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">PRODUCT 制作品类</div>
+        <h2 id="prodTitle">9一制作厂承接的定制制作品类</h2>
+        <p>下面这些品类覆盖了品牌日常中最常见的定制制作需求。点击标签筛选，或直接输入关键词，查看与你的项目形态接近的方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="品类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="display" aria-pressed="false">门店陈列</button>
+        <button class="chip" data-filter="gift" aria-pressed="false">品牌礼赠</button>
+        <button class="chip" data-filter="event" aria-pressed="false">活动道具</button>
+        <button class="chip" data-filter="struct" aria-pressed="false">结构件</button>
+        <div class="search-box">
+          <label class="hidden" for="prodSearch">搜索制作品类</label>
+          <input id="prodSearch" type="search" placeholder="搜索：亚克力 / 展架 / 礼盒…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="prodGrid">
+        <article class="card media" data-cat="display" data-key="亚克力展架 门店陈列 价签">
+          <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=70" alt="门店里摆放的定制制作亚克力陈列架与价签展示" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>亚克力陈列架</h3>
+            <p>透光清晰、边缘抛光细腻，适合美妆、数码、食品门店的层级陈列。可按货架尺寸定制制作，兼顾承重与视觉通透。</p>
+          </div>
+        </article>
+        <article class="card media" data-cat="display" data-key="展板 导视 门店 海报架">
+          <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49e?auto=format&fit=crop&w=800&q=70" alt="商场内定制的导视展板与海报架制作效果" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>导视展板与海报架</h3>
+            <p>铝合金边框配高精喷绘，画面可快拆更换。导视牌统一模数设计，多家门店同时上线也能保持视觉一致。</p>
+          </div>
+        </article>
+        <article class="card media" data-cat="gift" data-key="礼盒 包装 定制 插画">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=70" alt="品牌定制的礼盒包装制作成品与内衬结构" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>品牌礼盒与内衬</h3>
+            <p>支持烫金、压凹、UV与特种纸工艺，内衬按产品形状开模固定。适用于节庆礼赠、会员回馈与发布会伴手礼。</p>
+          </div>
+        </article>
+        <article class="card media" data-cat="gift" data-key="周边 徽章 帆布袋 定制 小物">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="9一制作厂出品的品牌周边小物与定制制作配件" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>品牌周边小物</h3>
+            <p>徽章、文具、挂绳、收纳袋等高频小物统一配色，适合快闪活动与社群运营。起订量友好，支持分批补货。</p>
+          </div>
+        </article>
+        <article class="card media" data-cat="event" data-key="活动 道具 展台 背景板 打卡">
+          <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="活动现场的定制制作背景板与打卡装置搭建完成" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>活动道具与打卡装置</h3>
+            <p>从背景板、签到台到异形打卡装置，按场地尺寸做模块化拆分，现场拼装更快，撤场也能重复使用。</p>
+          </div>
+        </article>
+        <article class="card media" data-cat="struct" data-key="结构件 钣金 支架 机架">
+          <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=70" alt="工厂内加工的定制制作金属结构件与支架组件" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>金属结构件与支架</h3>
+            <p>钣金折弯、焊接打磨、表面喷涂一体完成，配合非标支架与设备机架制作。注重结构稳定性与装配公差控制。</p>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="color:var(--ink-3);font-size:.92rem">没有匹配的制作品类，换个关键词试试，例如“展架”“礼盒”“支架”。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">PROCESS 制作流程</div>
+        <h2 id="procTitle">四步走完一个定制制作项目</h2>
+        <p>流程透明，是9一制作厂对客户最基本的承诺。每个节点都会同步进度与实物照片，任何工艺变更都会先征得确认。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>明确用途、数量、预算与到货时间，工程师给出可选工艺及工期评估，避免方案无法落地。</p>
+        </div>
+        <div class="step">
+          <h3>设计深化</h3>
+          <p>输出加工图与材料清单，标注关键尺寸与颜色标准，同步确认包装与运输方式。</p>
+        </div>
+        <div class="step">
+          <h3>打样确认</h3>
+          <p>实物样品寄送或视频验样，确认外观与结构后签样锁定标准，进入排产序列。</p>
+        </div>
+        <div class="step">
+          <h3>生产交付</h3>
+          <p>按批次质检、加固包装、按时发货，提供签收提醒与售后补单支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="case" class="alt" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">CASES 精选案例</div>
+        <h2 id="caseTitle">近期完成的定制制作项目</h2>
+        <p>以下案例来自不同行业客户的真实制作需求，均可在合理范围内提供工艺说明与结构参考。喜欢哪个项目，可以点个赞或收藏，方便后续沟通时直接引用。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card media">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="连锁烘焙门店定制制作的柜台陈列道具落地实拍" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>连锁烘焙门店柜台道具</h3>
+            <p>为28家门店统一制作烘焙陈列托盘与价签牌，木纹饰面搭配亚克力挡板，防水易清洁，两周内分批到店。</p>
+            <div class="case-actions">
+              <button class="mini" data-like aria-pressed="false">♡ 点赞 <span>126</span></button>
+              <button class="mini" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card media">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=70" alt="品牌发布会现场定制制作的签到台与主视觉装置" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>新品发布会主视觉装置</h3>
+            <p>参与制作主视觉背景、签到台与异形合影装置，模块化拆分便于运输，现场四小时完成搭建并顺利撤场。</p>
+            <div class="case-actions">
+              <button class="mini" data-like aria-pressed="false">♡ 点赞 <span>208</span></button>
+              <button class="mini" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card media">
+          <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=800&q=70" alt="企业年会定制制作的礼盒包装与定制制作手提袋" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>企业年会礼赠与包装</h3>
+            <p>定制礼盒内侧模切固定，外盒压凹烫金，配套手提袋与感谢卡，整批4200套按三个批次交付至不同城市。</p>
+            <div class="case-actions">
+              <button class="mini" data-like aria-pressed="false">♡ 点赞 <span>174</span></button>
+              <button class="mini" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card media">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="办公空间里定制制作的接待台与标识墙" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>办公空间标识与前台</h3>
+            <p>前台造型板与楼层索引牌统一制作，亚克力发光字配合不锈钢底托，夜间导视清晰，安装后整体感更强。</p>
+            <div class="case-actions">
+              <button class="mini" data-like aria-pressed="false">♡ 点赞 <span>93</span></button>
+              <button class="mini" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card media">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=70" alt="零售门店定制制作的展示立牌与商品陈列架" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>零售门店展示立牌</h3>
+            <p>磁吸式面板让促销画面可每周快速更换，底座加重防倾倒，适配门店高频更新的促销节奏。</p>
+            <div class="case-actions">
+              <button class="mini" data-like aria-pressed="false">♡ 点赞 <span>142</span></button>
+              <button class="mini" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card media">
+          <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=800&q=70" alt="活动展区定制的展架与道具在搭建中的场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>展会展位道具套装</h3>
+            <p>展位道具按两小时搭建窗口设计，连接件预制编号，同一套物料可跨城市复用，降低单场活动制作成本。</p>
+            <div class="case-actions">
+              <button class="mini" data-like aria-pressed="false">♡ 点赞 <span>118</span></button>
+              <button class="mini" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="kicker" style="color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.16em">ABOUT 关于9一制作厂</div>
+          <h2 id="aboutTitle" style="font-size:clamp(1.35rem,3vw,1.9rem);margin:.35rem 0 .8rem">一家把制作细节当回事的定制制作厂</h2>
+          <p style="color:var(--ink-2)">9一制作厂的名字里，那个“一”说的是一件事从头做到尾。设计在厂里、打样在厂里、生产也在厂里，客户不需要在多家供应商之间来回对参数。我们把高频的定制制作需求沉淀成标准工艺包，同时保留非标件的开发能力，既能保证报价与工期可控，也能应付形状复杂的创意。</p>
+          <p style="color:var(--ink-2)">车间实行分区管理：木作区、亚克力区、金属区与装配区各自独立，粉尘、溶剂与金属加工互不干扰。品控记录按订单归档，后续补单、加印、修改配色都能快速接上，不必从零沟通。</p>
+          <ul class="chk">
+            <li>设计工程师与工艺师联合评审，方案阶段即给出加工可行性</li>
+            <li>常规物料小批量起订，支持分批发货与门店直配</li>
+            <li>订单资料长期留存，补单不重复打样、不重复收费</li>
+            <li>现场装配说明与零件编号随货同行，降低落地难度</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=900&q=70" alt="9一制作厂生产车间内整齐排列的定制制作设备与半成品" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">NEWS 厂区动态</div>
+        <h2 id="newsTitle">最近三个月，9一制作厂在忙什么</h2>
+        <p>记录工艺调整、产能变化与项目节点，也顺便分享一些定制制作里容易被忽略的细节。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026.11<small>产能</small></div>
+          <div>
+            <h3>装配区新增两条异形件流水线</h3>
+            <p>新线投用后，异形装置与打卡道具的日均装配量提升约四成。此前需要外协的金属连接件也转为厂内完成，交期稳定性明显改善，定制制作项目在旺季的排期压力得到缓解。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10<small>工艺</small></div>
+          <div>
+            <h3>木纹饰面工艺升级，边缘收口更细</h3>
+            <p>针对陈列道具常见的磕碰问题，改用分层封边处理，边角圆润不易起皮。已完工的二十余家门店反馈清洁更方便，后续所有定制制作木作件统一采用新工艺。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.09<small>品控</small></div>
+          <div>
+            <h3>成品全检记录改为批次归档</h3>
+            <p>每批出货附带尺寸抽检、色差比对与表面瑕疵三项记录，客户可据批次号追溯。品控方式调整后，收货环节的争议数量下降，返工成本也得到控制。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.08<small>服务</small></div>
+          <div>
+            <h3>打样响应提速，常规件承诺48小时</h3>
+            <p>通过把常用板材、亚克力与五金件做成常备库存，常规结构件的打样周期压缩到两天内。客户确认方案后即可看到实物，减少方案反复，定制制作决策效率更高。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" aria-labelledby="revTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">REVIEWS 客户反馈</div>
+        <h2 id="revTitle">来自合作客户的真实评价</h2>
+        <p>定制制作做得怎么样，客户在收货当天就有答案。以下评价均取得客户同意后使用。</p>
+      </div>
+      <div class="grid g3">
+        <article class="review">
+          <p class="quote">“我们门店的陈列道具形状比较特殊，之前问了几家都说做不了。9一制作厂这边先出了结构方案，再给实物样品，最后到店安装基本没有返工。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><b>林女士</b><span>连锁烘焙品牌 · 运营负责人</span></div></div>
+        </article>
+        <article class="review">
+          <p class="quote">“发布会时间卡得很紧，他们按模块拆好件、编好号，现场搭建比预期还省了半天。撤场后道具还能继续用在别的城市，挺划算。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><b>周先生</b><span>消费电子品牌 · 市场经理</span></div></div>
+        </article>
+        <article class="review">
+          <p class="quote">“四千多套礼盒分三批发往不同城市，数量没有出错，包装也很稳。最省心的是后续补做两百套，资料都在，不用重新打样。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈女士</b><span>企业行政部 · 采购主管</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ 常见问题</div>
+        <h2 id="faqTitle">关于定制制作，客户最常问的六个问题</h2>
+        <p>点击问题即可展开答案。还有未覆盖的情况，欢迎通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">定制制作的起订量是多少？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>常规品类从50件起做，小批量的礼赠周边与徽章类可以更低。异形结构件因涉及开模与夹具调试，建议单次数量不低于100件，具体可根据实际需求再评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">从下单到交货一般需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>常规物料打样48小时，确认样品后批量制作一般需要7至12个工作日；涉及钣金加工、复杂喷涂或大件装置的项目，工期会相应延长，签约前会给出明确的节点表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">只有一张效果图，能帮我把结构做出来吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可以。9一制作厂会结合使用场景与承重要求，把效果图转成加工图，并给出材料与工艺的替代建议。方案确认后再进入打样，避免因结构不可行造成反复修改。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">可以分批发货到不同城市吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>支持。提供分批时间表与收货地址清单后，我们按批次包装、编号并发货，随箱附装配说明与零件清单，方便各地门店或现场人员直接上手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">定制制作的产品如何保证质量？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>来料抽检、过程巡检、成品全检三道关口，每批出货附带质检记录。如因制作原因出现结构问题或明显色差，按批次追溯后安排补做或返修。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">运输途中有破损怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>易碎件与异形件采用加厚缓冲与独立分格包装，签收时建议先验外观。如发现运输破损，提供开箱照片与批次号，我们核对后尽快补发，必要时安排上门协同安装。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="ctaTitle">把你的定制制作需求交给9一制作厂</h2>
+          <p>提供用途、数量与期望到货时间，我们会在一工作日内回复工艺建议与初步报价。也可直接预约到厂看样，现场确认材质与做工。</p>
+        </div>
+        <div class="btn-row" style="margin:0">
+          <button class="btn btn-primary" id="openSample">预约打样沟通</button>
+          <button class="btn btn-ghost" id="openCopy">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>9一制作厂</h4>
+        <p style="margin:0;color:#9fb2c0;font-size:.88rem">专注一站式定制制作服务，设计深化、打样试产、批量生产与交付售后由厂内团队统一承接。</p>
+      </div>
+      <div>
+        <h4>制作服务</h4>
+        <ul>
+          <li><a href="#product">亚克力陈列架</a></li>
+          <li><a href="#product">品牌礼盒包装</a></li>
+          <li><a href="#product">活动道具装置</a></li>
+          <li><a href="#product">金属结构件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#about">关于9一制作厂</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#case">精选案例</a></li>
+          <li><a href="#news">厂区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>咨询热线：400-816-9109</li>
+          <li>工作日：09:00–18:30</li>
+          <li>打样预约：周一至周六</li>
+          <li><a href="#contact">在线留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9一制作厂官网 · 保留所有权利</span>
+      <span>定制制作 · 一站式交付 · 品质可追溯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="sampleModal" role="dialog" aria-modal="true" aria-labelledby="sampleTitle">
+  <div class="modal">
+    <h3 id="sampleTitle">预约打样沟通</h3>
+    <p>留下需求要点，9一制作厂顾问会在一工作日内联系你，确认工艺可行性与打样安排。</p>
+    <label for="cName">称呼</label>
+    <input id="cName" type="text" placeholder="例如：陈先生 / 某品牌市场部">
+    <label for="cType">需求品类</label>
+    <input id="cType" type="text" placeholder="例如：门店陈列架 / 礼盒包装">
+    <label for="cNote">需求说明</label>
+    <textarea id="cNote" placeholder="数量、期望到货时间、尺寸或参考图说明…"></textarea>
+    <div class="close-row">
+      <button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)" data-close>稍后再说</button>
+      <button class="btn btn-primary" id="submitSample">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="copyModal" role="dialog" aria-modal="true" aria-labelledby="copyTitle">
+  <div class="modal">
+    <h3 id="copyTitle">复制页面链接</h3>
+    <p>把9一制作厂官网分享给同事或供应商，方便一起确认定制制作需求。</p>
+    <label for="copyInput">页面地址</label>
+    <input id="copyInput" type="text" readonly value="https://www.9yizy.com/">
+    <div class="rate-stars" style="margin-top:1rem" role="group" aria-label="分享意愿">
+      <button type="button" data-star>分享给同事</button>
+      <button type="button" data-star>分享给供应商</button>
+      <button type="button" data-star>收藏到稍后</button>
+    </div>
+    <div class="close-row">
+      <button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)" data-close>关闭</button>
+      <button class="btn btn-primary" id="doCopy">一键复制</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.9yizy.com/#org",
+      "name":"9一制作厂",
+      "alternateName":"9一制作厂官网",
+      "url":"https://www.9yizy.com/",
+      "description":"9一制作厂提供一站式定制制作服务，涵盖设计深化、打样试产、柔性批量生产与交付售后。",
+      "telephone":"400-816-9109",
+      "areaServed":"CN",
+      "knowsAbout":["定制制作","亚克力陈列架","品牌礼盒包装","活动道具","金属结构件"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.9yizy.com/#website",
+      "url":"https://www.9yizy.com/",
+      "name":"9一制作厂官网",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.9yizy.com/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"定制制作的起订量是多少？","acceptedAnswer":{"@type":"Answer","text":"常规品类从50件起做，礼赠周边与徽章类可更低；异形结构件建议单次不低于100件。"}},
+        {"@type":"Question","name":"从下单到交货一般需要多久？","acceptedAnswer":{"@type":"Answer","text":"常规物料打样48小时，确认样品后批量制作约7至12个工作日，复杂项目另行安排节点。"}},
+        {"@type":"Question","name":"可以分批发货到不同城市吗？","acceptedAnswer":{"@type":"Answer","text":"支持分批发货，按批次编号包装并附装配说明，方便各地现场直接使用。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 品类标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#prodGrid .card'));
+  var searchInput = document.getElementById('prodSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = (!kw) || (keys.toLowerCase().indexOf(kw) > -1);
+      var ok = matchCat && matchKw;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    noResult.classList.toggle('hidden', shown > 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var base = parseInt(numEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base - 1;
+      likeBtn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var fOn = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', fOn ? 'true' : 'false');
+      favBtn.textContent = fOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(fOn ? '已收藏该案例，方便后续沟通引用' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-btn'), function(btn){
+    var panel = btn.nextElementSibling;
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? '0px' : (panel.scrollHeight + 20) + 'px';
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var sampleModal = document.getElementById('sampleModal');
+  var copyModal = document.getElementById('copyModal');
+
+  function openModal(el){
+    el.classList.add('open');
+    var focusable = el.querySelector('input, textarea, button');
+    if(focusable) focusable.focus();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(el){
+    el.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'), function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask || e.target.hasAttribute('data-close')) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('openSample').addEventListener('click', function(){ openModal(sampleModal); });
+  document.getElementById('openCopy').addEventListener('click', function(){ openModal(copyModal); });
+
+  document.getElementById('submitSample').addEventListener('click', function(){
+    var name = document.getElementById('cName').value.trim();
+    var type = document.getElementById('cType').value.trim();
+    if(!name || !type){
+      showToast('请先填写称呼与需求品类');
+      return;
+    }
+    closeModal(sampleModal);
+    showToast('需求已提交，9一制作厂顾问将尽快联系你');
+    document.getElementById('cName').value = '';
+    document.getElementById('cType').value = '';
+    document.getElementById('cNote').value = '';
+  });
+
+  var copyInput = document.getElementById('copyInput');
+  document.getElementById('doCopy').addEventListener('click', function(){
+    var text = copyInput.value;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        copyInput.select();
+        document.execCommand('copy');
+        showToast('链接已复制到剪贴板');
+      });
+    } else {
+      copyInput.select();
+      document.execCommand('copy');
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-star]'), function(btn){
+    btn.addEventListener('click', function(){
+      btn.classList.toggle('on');
+      showToast(btn.classList.contains('on') ? '已标记：' + btn.textContent : '已取消标记');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 窗口尺寸变化时重算 FAQ 高度 ---------- */
+  window.addEventListener('resize', function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-btn[aria-expanded="true"]'), function(btn){
+      var panel = btn.nextElementSibling;
+      panel.style.maxHeight = (panel.scrollHeight + 20) + 'px';
+    });
+  });
+})();
+</script>
+</body>
+        </html>
